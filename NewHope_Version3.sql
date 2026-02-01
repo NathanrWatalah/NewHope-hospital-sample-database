@@ -470,3 +470,4 @@ Extending the schema
   - Stored procedures for common operations (admit/discharge patient, post payment).
   - Triggers or constraints to maintain Avail_Beds when patients are admitted/discharged (or manage via transactions in application logic).
 
+Author: Nathan R. Watalah
